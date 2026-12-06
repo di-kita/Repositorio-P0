@@ -103,7 +103,7 @@ if not var_amb.is_file():
                 print("Caminho da pasta de LAUDOS SEPARADOS verificado.")
             else:
                 print("O caminho da pasta de LAUDOS SEPARADOS não existe. Favor informar o caminho correto")
-                pasta_laudos = ""
+                pasta_saida = ""
         
         # Indicação do endereço do servidor Ollama, caso o usuário pressione Enter sem digitar um endereço, será considerado o endereço padrão
         servidor = input(r"Por favor, digite o endereço do servidor Ollama (Ex: http://127.0.0.1:11434), ou Enter para endereço padrão: ").strip()
