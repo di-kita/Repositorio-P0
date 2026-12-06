@@ -26,7 +26,7 @@ def pasta_valida(entrada: str) -> bool:
         return False
 
 
-# Função que envia as instruções (prompt) e o texto da página para a LLM identificar o código do laudo
+# Função que envia as instruções (prompt) e o texto da página do laudo para a LLM identificar o código do laudo
 def identificar_codigo(texto):
     prompt = f"""Sua tarefa é varrer TODO o texto abaixo e localizar a sequência desejada, mesmo que ela esteja no meio de uma frase, dentro de uma tabela ou junto de outras palavras.
     
