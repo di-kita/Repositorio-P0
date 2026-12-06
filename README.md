@@ -42,3 +42,4 @@ Para identificação de códigos com padrões diferentes, é necessário adaptar
 No demais, como mencionado anteriormente, os textos presentes no arquivo PDF não podem estar em formato de imagem pois a biblioteca que os lê para enviar à LLM não é capaz de extrair o texto das imagens.
 
 LINK DO VÍDEO
+https://youtu.be/jmP4JWo9ed4
